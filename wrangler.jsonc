@@ -1,0 +1,14 @@
+{
+  "name": "dispatchsynq-platform-ops",
+  "main": "worker.js",
+  "compatibility_date": "2026-11-28",
+  "workers_dev": true,
+  "preview_urls": false,
+  "ratelimits": [
+    {
+      "name": "LOGIN_LIMIT",
+      "namespace_id": "738424961",
+      "simple": { "limit": 10, "period": 60 }
+    }
+  ]
+}
