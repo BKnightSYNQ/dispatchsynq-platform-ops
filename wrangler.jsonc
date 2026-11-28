@@ -4,11 +4,24 @@
   "compatibility_date": "2026-11-28",
   "workers_dev": true,
   "preview_urls": false,
+  "vars": {
+    "OPERATOR_ENV": "foundation"
+  },
+  "d1_databases": [
+    {
+      "binding": "OPERATOR_DB",
+      "database_name": "dispatchsynq-operator-foundation",
+      "database_id": "224c60cc-845e-45a1-a227-96e44e7654a0"
+    }
+  ],
   "ratelimits": [
     {
       "name": "LOGIN_LIMIT",
       "namespace_id": "738424961",
-      "simple": { "limit": 10, "period": 60 }
+      "simple": {
+        "limit": 10,
+        "period": 60
+      }
     }
   ]
 }
